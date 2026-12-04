@@ -6,7 +6,7 @@
 | Analyst(s) / agent used | |
 | Time window searched | |
 | Scope (tenants, hosts, users) | |
-| **Outcome** | Confirmed compromise / No evidence / Data gap |
+| **Outcome** | Confirmed compromise / No evidence / Data gap / N/A |
 
 ## Data source checks
 | Source needed (section 4) | Available? | Retention | Notes |

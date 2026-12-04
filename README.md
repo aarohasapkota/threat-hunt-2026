@@ -9,6 +9,21 @@ Built 2026-12-04 from a sweep of the 2026 threat landscape:
 - Software supply-chain attacks.
 - Cloud, identity and AI attack research.
 
+## Quick start: running a hunt with an AI agent
+1. Clone this repo and open the folder in your AI coding tool.
+2. Type **`/hunt`** (in Cline it's `/hunt.md`). In tools without slash commands, such as Codex or Aider, type **"start a hunt"**.
+3. The first time, the agent asks up to 8 questions about your environment and saves the answers to `environment.local.md`, which is never committed.
+4. It recommends the 3 hunts that matter most for your setup. Pick one.
+5. It goes query by query. It adapts each query to your SIEM, and either you run it and reply with the results (or save them as a CSV in `results/`), or it runs the query itself if it has read-only access.
+6. Progress saves to `results/<date>_<HuntID>.md` after every step. When the hunt is done, or the chat gets long, **open a new chat** and type `/hunt continue` or `/hunt` for the next one.
+
+| Command | Does |
+|---|---|
+| `/hunt` | First run: environment setup, then recommends the next hunts |
+| `/hunt H22` | Starts (or resumes) a specific hunt |
+| `/hunt continue` | Resumes the unfinished hunt |
+| `python3 tools/hunt.py status` | Shows hunts done and in progress (no AI needed) |
+
 ## What's here
 | Path | What |
 |---|---|

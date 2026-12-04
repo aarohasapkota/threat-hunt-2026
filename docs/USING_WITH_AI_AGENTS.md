@@ -14,6 +14,8 @@ These hunts work with any AI coding assistant: Cursor, Claude Code, GitHub Copil
 | Windsurf | `.windsurf/rules/threat-hunt.md` |
 | Cline | `.clinerules/threat-hunt.md` |
 
+**The easy way:** type `/hunt` (Claude Code, Cursor, Gemini CLI, Copilot in VS Code, Windsurf) or `/hunt.md` (Cline). In Codex, Aider or anything else, type "start a hunt". The agent follows `docs/START_HUNT.md`. The prompts below are for doing individual steps by hand.
+
 If your tool isn't listed, tell it: *"Read AGENTS.md and follow it."*
 
 ## Before you start

@@ -13,6 +13,9 @@ This repo is a threat hunting playbook: 40 hunts (`hunts/H01`–`H40`) with ATT&
 - Don't re-read files you already have. Keep replies short: tables and bullets, no restating the hunt.
 - Detailed workflows (adapt, run, triage, write up, detections, new hunt) are in `docs/AGENT_WORKFLOWS.md`. Read only the section you need.
 
+## Starting a hunt
+If the user says `/hunt`, "start a hunt", "next hunt" or "continue", follow `docs/START_HUNT.md`. Progress lives in `results/` (`python3 tools/hunt.py status`).
+
 ## Environment
 Read `environment.local.md` (gitignored) if it exists. If it doesn't, ask the user for their SIEM, tables and stack, or offer to fill one in from `environment.example.md`. Never guess field names.
 
