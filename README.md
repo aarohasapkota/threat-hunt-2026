@@ -20,6 +20,9 @@ Built 2026-12-04 from a sweep of the 2026 threat landscape:
 | `research/01–05` | Raw research with source URLs and a confidence tag per item |
 | `tools/build_navigator_layer.py` | Rebuilds the layer after you add or edit hunts (`hunts/_techniques/HNN.json`) |
 
+## Using it with AI coding agents
+Any AI coding assistant (Cursor, Claude Code, Copilot, Codex, Gemini CLI, Windsurf, Cline, Aider and others) can plan, adapt, run, triage and write up these hunts. The rules live in [`AGENTS.md`](AGENTS.md), and the how-to and prompts are in [`docs/USING_WITH_AI_AGENTS.md`](docs/USING_WITH_AI_AGENTS.md). Describe your environment in `environment.local.md` (copy it from `environment.example.md`; it's gitignored).
+
 ## How to use it
 1. **Scope out what doesn't apply.** Every hunt has a *Preconditions* row; for example, H03 only matters if you run PAN-OS with Captive Portal exposed. Mark the hunts that don't apply as N/A, then work through the rest.
 2. **Pull the primary IOCs first** for the edge hunts H01–H07. The research reached most vendor reports (Volexity, Unit 42, Talos, Rapid7) only through secondary coverage, so the hunts are behaviour-based. Add the vendor IOCs to each hunt's section 6.

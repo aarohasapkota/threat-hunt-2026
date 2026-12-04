@@ -1,0 +1,8 @@
+# Environment-specific and sensitive. Never commit these.
+environment.local.md
+*.local.md
+results/
+exports/
+*.csv
+*.xlsx
+.env
