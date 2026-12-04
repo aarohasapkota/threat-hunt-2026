@@ -1,0 +1,1 @@
+{"id": "H14", "title": "Malicious documents and Windows security-feature-bypass phishing chains", "priority": "P1", "techniques": ["T1566.001", "T1204.002", "T1553.005", "T1218.005", "T1059.005", "T1059.007", "T1059.003", "T1059.001", "T1547.001", "T1137.006", "T1620", "T1071.001", "T1102", "T1187", "T1005", "T1041"]}

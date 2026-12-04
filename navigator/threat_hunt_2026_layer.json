@@ -1,0 +1,2391 @@
+{
+  "name": "Threat Hunt Program 2026",
+  "versions": {
+    "layer": "4.5",
+    "navigator": "5.1.0",
+    "attack": "18"
+  },
+  "domain": "enterprise-attack",
+  "description": "40 hunt hypotheses built from the 2026 threat landscape. Score = number of hunts covering the technique.",
+  "techniques": [
+    {
+      "techniqueID": "T1003",
+      "score": 2,
+      "comment": "Hunts: H06, H10",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1003.001",
+      "score": 5,
+      "comment": "Hunts: H08, H09, H11, H16, H38",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1003.002",
+      "score": 1,
+      "comment": "Hunts: H40",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1003.003",
+      "score": 2,
+      "comment": "Hunts: H38, H39",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1003.006",
+      "score": 1,
+      "comment": "Hunts: H24",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1003.008",
+      "score": 1,
+      "comment": "Hunts: H13",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1005",
+      "score": 5,
+      "comment": "Hunts: H01, H13, H14, H21, H33",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1014",
+      "score": 3,
+      "comment": "Hunts: H13, H16, H39",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1016",
+      "score": 1,
+      "comment": "Hunts: H04",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1018",
+      "score": 12,
+      "comment": "Hunts: H02, H03, H04, H05, H06, H07, H10, H11, H18, H24, H38, H40",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1021.001",
+      "score": 11,
+      "comment": "Hunts: H01, H02, H03, H04, H05, H06, H07, H08, H11, H24, H38",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1021.002",
+      "score": 11,
+      "comment": "Hunts: H01, H02, H04, H05, H06, H07, H08, H09, H15, H24, H38",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1021.004",
+      "score": 4,
+      "comment": "Hunts: H03, H10, H13, H39",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1021.006",
+      "score": 6,
+      "comment": "Hunts: H04, H07, H08, H09, H24, H38",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1027",
+      "score": 1,
+      "comment": "Hunts: H12",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1036.003",
+      "score": 2,
+      "comment": "Hunts: H20, H32",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1036.005",
+      "score": 3,
+      "comment": "Hunts: H13, H21, H39",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1041",
+      "score": 5,
+      "comment": "Hunts: H06, H09, H12, H14, H31",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1046",
+      "score": 3,
+      "comment": "Hunts: H02, H06, H38",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1047",
+      "score": 1,
+      "comment": "Hunts: H39",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1048",
+      "score": 3,
+      "comment": "Hunts: H02, H07, H38",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1053.003",
+      "score": 1,
+      "comment": "Hunts: H34",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1053.005",
+      "score": 3,
+      "comment": "Hunts: H07, H20, H38",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1056",
+      "score": 2,
+      "comment": "Hunts: H01, H05",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1056.002",
+      "score": 1,
+      "comment": "Hunts: H21",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1056.003",
+      "score": 1,
+      "comment": "Hunts: H23",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1059.001",
+      "score": 12,
+      "comment": "Hunts: H08, H09, H11, H12, H14, H16, H18, H19, H33, H35, H39, H40",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1059.002",
+      "score": 1,
+      "comment": "Hunts: H21",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1059.003",
+      "score": 4,
+      "comment": "Hunts: H08, H09, H11, H14",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1059.004",
+      "score": 10,
+      "comment": "Hunts: H01, H03, H04, H10, H12, H13, H31, H34, H35, H39",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1059.005",
+      "score": 1,
+      "comment": "Hunts: H14",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1059.006",
+      "score": 3,
+      "comment": "Hunts: H31, H32, H34",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1059.007",
+      "score": 7,
+      "comment": "Hunts: H04, H14, H21, H32, H33, H37, H40",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1068",
+      "score": 8,
+      "comment": "Hunts: H04, H06, H08, H09, H13, H16, H17, H30",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1069.002",
+      "score": 3,
+      "comment": "Hunts: H01, H03, H38",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1069.003",
+      "score": 1,
+      "comment": "Hunts: H22",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1070",
+      "score": 2,
+      "comment": "Hunts: H02, H10",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1070.001",
+      "score": 2,
+      "comment": "Hunts: H07, H38",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1070.002",
+      "score": 2,
+      "comment": "Hunts: H01, H03",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1070.004",
+      "score": 3,
+      "comment": "Hunts: H07, H12, H13",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1070.008",
+      "score": 1,
+      "comment": "Hunts: H23",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1071.001",
+      "score": 6,
+      "comment": "Hunts: H14, H21, H32, H34, H35, H40",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1071.004",
+      "score": 1,
+      "comment": "Hunts: H19",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1072",
+      "score": 1,
+      "comment": "Hunts: H29",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1074",
+      "score": 1,
+      "comment": "Hunts: H10",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1078",
+      "score": 13,
+      "comment": "Hunts: H01, H02, H03, H06, H07, H10, H13, H17, H33, H37, H38, H39, H40",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1078.002",
+      "score": 3,
+      "comment": "Hunts: H05, H15, H24",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1078.004",
+      "score": 11,
+      "comment": "Hunts: H19, H23, H25, H26, H27, H28, H29, H30, H31, H34, H40",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1082",
+      "score": 3,
+      "comment": "Hunts: H10, H12, H40",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1083",
+      "score": 1,
+      "comment": "Hunts: H12",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1087",
+      "score": 1,
+      "comment": "Hunts: H39",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1087.002",
+      "score": 7,
+      "comment": "Hunts: H01, H03, H05, H07, H18, H24, H38",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1087.004",
+      "score": 3,
+      "comment": "Hunts: H22, H25, H29",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1090",
+      "score": 2,
+      "comment": "Hunts: H37, H40",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1090.001",
+      "score": 3,
+      "comment": "Hunts: H03, H07, H39",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1090.003",
+      "score": 1,
+      "comment": "Hunts: H07",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1098",
+      "score": 10,
+      "comment": "Hunts: H03, H04, H06, H11, H15, H16, H24, H25, H31, H32",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1098.001",
+      "score": 2,
+      "comment": "Hunts: H25, H27",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1098.002",
+      "score": 1,
+      "comment": "Hunts: H09",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1098.003",
+      "score": 1,
+      "comment": "Hunts: H29",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1098.005",
+      "score": 2,
+      "comment": "Hunts: H22, H23",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1102",
+      "score": 3,
+      "comment": "Hunts: H14, H19, H35",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1102.002",
+      "score": 2,
+      "comment": "Hunts: H13, H39",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1105",
+      "score": 6,
+      "comment": "Hunts: H17, H19, H20, H32, H33, H40",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1110",
+      "score": 1,
+      "comment": "Hunts: H07",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1110.001",
+      "score": 1,
+      "comment": "Hunts: H02",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1110.002",
+      "score": 1,
+      "comment": "Hunts: H15",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1112",
+      "score": 2,
+      "comment": "Hunts: H17, H20",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1114.001",
+      "score": 1,
+      "comment": "Hunts: H09",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1114.002",
+      "score": 3,
+      "comment": "Hunts: H09, H22, H36",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1114.003",
+      "score": 4,
+      "comment": "Hunts: H12, H22, H36, H39",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1119",
+      "score": 1,
+      "comment": "Hunts: H12",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1133",
+      "score": 4,
+      "comment": "Hunts: H06, H10, H37, H39",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1134.001",
+      "score": 1,
+      "comment": "Hunts: H16",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1136.001",
+      "score": 5,
+      "comment": "Hunts: H01, H02, H05, H11, H16",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1136.002",
+      "score": 2,
+      "comment": "Hunts: H06, H11",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1136.003",
+      "score": 1,
+      "comment": "Hunts: H29",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1137.006",
+      "score": 1,
+      "comment": "Hunts: H14",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1176.001",
+      "score": 2,
+      "comment": "Hunts: H19, H33",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1176.002",
+      "score": 1,
+      "comment": "Hunts: H33",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1187",
+      "score": 2,
+      "comment": "Hunts: H14, H15",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1189",
+      "score": 1,
+      "comment": "Hunts: H19",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1190",
+      "score": 20,
+      "comment": "Hunts: H01, H02, H03, H04, H05, H06, H07, H08, H09, H10, H11, H12, H13, H24, H25, H30, H34, H38, H39, H40",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1195",
+      "score": 1,
+      "comment": "Hunts: H13",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1195.001",
+      "score": 2,
+      "comment": "Hunts: H31, H32",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1195.002",
+      "score": 6,
+      "comment": "Hunts: H21, H27, H31, H32, H33, H35",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1199",
+      "score": 2,
+      "comment": "Hunts: H26, H31",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1202",
+      "score": 1,
+      "comment": "Hunts: H20",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1204",
+      "score": 1,
+      "comment": "Hunts: H18",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1204.002",
+      "score": 4,
+      "comment": "Hunts: H14, H21, H35, H37",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1204.004",
+      "score": 2,
+      "comment": "Hunts: H19, H21",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1210",
+      "score": 1,
+      "comment": "Hunts: H24",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1211",
+      "score": 1,
+      "comment": "Hunts: H08",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1213",
+      "score": 3,
+      "comment": "Hunts: H01, H12, H35",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1213.002",
+      "score": 2,
+      "comment": "Hunts: H08, H23",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1213.003",
+      "score": 1,
+      "comment": "Hunts: H37",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1213.004",
+      "score": 2,
+      "comment": "Hunts: H23, H26",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1218.005",
+      "score": 3,
+      "comment": "Hunts: H14, H19, H20",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1218.011",
+      "score": 1,
+      "comment": "Hunts: H20",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1219",
+      "score": 7,
+      "comment": "Hunts: H06, H07, H11, H18, H29, H37, H38",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1219.002",
+      "score": 1,
+      "comment": "Hunts: H18",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1482",
+      "score": 1,
+      "comment": "Hunts: H24",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1484.002",
+      "score": 1,
+      "comment": "Hunts: H09",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1485",
+      "score": 6,
+      "comment": "Hunts: H02, H25, H27, H28, H29, H40",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1486",
+      "score": 14,
+      "comment": "Hunts: H02, H03, H04, H05, H06, H08, H10, H11, H17, H18, H20, H27, H28, H38",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1489",
+      "score": 4,
+      "comment": "Hunts: H03, H10, H17, H38",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1490",
+      "score": 6,
+      "comment": "Hunts: H06, H10, H27, H28, H38, H40",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1496",
+      "score": 3,
+      "comment": "Hunts: H27, H30, H34",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1498",
+      "score": 1,
+      "comment": "Hunts: H04",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1505",
+      "score": 3,
+      "comment": "Hunts: H03, H06, H34",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1505.003",
+      "score": 8,
+      "comment": "Hunts: H04, H05, H08, H09, H11, H12, H34, H40",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1526",
+      "score": 2,
+      "comment": "Hunts: H25, H28",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1528",
+      "score": 4,
+      "comment": "Hunts: H22, H23, H26, H31",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1530",
+      "score": 3,
+      "comment": "Hunts: H23, H27, H28",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1531",
+      "score": 1,
+      "comment": "Hunts: H29",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1534",
+      "score": 3,
+      "comment": "Hunts: H22, H23, H36",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1537",
+      "score": 2,
+      "comment": "Hunts: H25, H28",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1539",
+      "score": 3,
+      "comment": "Hunts: H05, H19, H36",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1543.001",
+      "score": 1,
+      "comment": "Hunts: H21",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1543.002",
+      "score": 2,
+      "comment": "Hunts: H13, H39",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1543.003",
+      "score": 2,
+      "comment": "Hunts: H17, H38",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1546",
+      "score": 1,
+      "comment": "Hunts: H35",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1547.001",
+      "score": 4,
+      "comment": "Hunts: H07, H14, H32, H38",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1550",
+      "score": 1,
+      "comment": "Hunts: H08",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1550.001",
+      "score": 3,
+      "comment": "Hunts: H22, H25, H26",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1550.004",
+      "score": 2,
+      "comment": "Hunts: H05, H36",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1552.001",
+      "score": 14,
+      "comment": "Hunts: H03, H04, H05, H07, H08, H12, H25, H27, H28, H31, H32, H33, H34, H35",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1552.004",
+      "score": 6,
+      "comment": "Hunts: H08, H09, H13, H25, H28, H31",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1552.005",
+      "score": 1,
+      "comment": "Hunts: H34",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1552.007",
+      "score": 1,
+      "comment": "Hunts: H30",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1553.001",
+      "score": 1,
+      "comment": "Hunts: H21",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1553.005",
+      "score": 1,
+      "comment": "Hunts: H14",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1554",
+      "score": 2,
+      "comment": "Hunts: H12, H31",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1555",
+      "score": 10,
+      "comment": "Hunts: H01, H02, H04, H06, H07, H10, H11, H12, H25, H38",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1555.001",
+      "score": 1,
+      "comment": "Hunts: H21",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1555.003",
+      "score": 4,
+      "comment": "Hunts: H19, H33, H37, H40",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1555.006",
+      "score": 2,
+      "comment": "Hunts: H25, H28",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1556",
+      "score": 3,
+      "comment": "Hunts: H04, H15, H24",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1556.006",
+      "score": 1,
+      "comment": "Hunts: H23",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1557",
+      "score": 3,
+      "comment": "Hunts: H15, H23, H24",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1557.001",
+      "score": 1,
+      "comment": "Hunts: H15",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1558.003",
+      "score": 1,
+      "comment": "Hunts: H24",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1560.001",
+      "score": 1,
+      "comment": "Hunts: H38",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1561",
+      "score": 1,
+      "comment": "Hunts: H29",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1561.002",
+      "score": 1,
+      "comment": "Hunts: H40",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1562",
+      "score": 1,
+      "comment": "Hunts: H28",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1562.001",
+      "score": 6,
+      "comment": "Hunts: H06, H10, H11, H16, H17, H38",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1562.004",
+      "score": 3,
+      "comment": "Hunts: H02, H10, H38",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1562.008",
+      "score": 1,
+      "comment": "Hunts: H27",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1564.006",
+      "score": 1,
+      "comment": "Hunts: H20",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1564.008",
+      "score": 2,
+      "comment": "Hunts: H22, H36",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1565.001",
+      "score": 1,
+      "comment": "Hunts: H01",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1566.001",
+      "score": 6,
+      "comment": "Hunts: H09, H14, H15, H22, H36, H40",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1566.002",
+      "score": 4,
+      "comment": "Hunts: H15, H21, H22, H36",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1566.003",
+      "score": 3,
+      "comment": "Hunts: H18, H21, H37",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1566.004",
+      "score": 2,
+      "comment": "Hunts: H23, H26",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1567",
+      "score": 15,
+      "comment": "Hunts: H05, H08, H09, H10, H12, H13, H23, H26, H31, H32, H33, H34, H35, H37, H39",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1567.002",
+      "score": 6,
+      "comment": "Hunts: H02, H06, H07, H18, H21, H38",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1569.002",
+      "score": 1,
+      "comment": "Hunts: H38",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1570",
+      "score": 3,
+      "comment": "Hunts: H02, H07, H11",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1572",
+      "score": 6,
+      "comment": "Hunts: H03, H07, H10, H13, H38, H39",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1574.002",
+      "score": 2,
+      "comment": "Hunts: H39, H40",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1578.002",
+      "score": 1,
+      "comment": "Hunts: H27",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1580",
+      "score": 3,
+      "comment": "Hunts: H27, H28, H34",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1583.001",
+      "score": 1,
+      "comment": "Hunts: H23",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1584.008",
+      "score": 1,
+      "comment": "Hunts: H07",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1585.001",
+      "score": 1,
+      "comment": "Hunts: H37",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1595.002",
+      "score": 1,
+      "comment": "Hunts: H34",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1606.002",
+      "score": 2,
+      "comment": "Hunts: H09, H25",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1609",
+      "score": 1,
+      "comment": "Hunts: H30",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1610",
+      "score": 1,
+      "comment": "Hunts: H30",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1611",
+      "score": 1,
+      "comment": "Hunts: H30",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1613",
+      "score": 1,
+      "comment": "Hunts: H30",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1620",
+      "score": 3,
+      "comment": "Hunts: H01, H14, H21",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1621",
+      "score": 1,
+      "comment": "Hunts: H23",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1649",
+      "score": 2,
+      "comment": "Hunts: H15, H24",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1656",
+      "score": 2,
+      "comment": "Hunts: H18, H37",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1657",
+      "score": 4,
+      "comment": "Hunts: H22, H28, H36, H37",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1/P2"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1667",
+      "score": 1,
+      "comment": "Hunts: H18",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1671",
+      "score": 1,
+      "comment": "Hunts: H26",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    },
+    {
+      "techniqueID": "T1672",
+      "score": 1,
+      "comment": "Hunts: H36",
+      "enabled": true,
+      "showSubtechniques": true,
+      "metadata": [
+        {
+          "name": "priority",
+          "value": "P1"
+        }
+      ]
+    }
+  ],
+  "gradient": {
+    "colors": [
+      "#fff3b0",
+      "#f4a261",
+      "#d62828"
+    ],
+    "minValue": 1,
+    "maxValue": 20
+  },
+  "legendItems": [
+    {
+      "label": "Covered by 1 hunt",
+      "color": "#fff3b0"
+    },
+    {
+      "label": "Covered by 20 hunts",
+      "color": "#d62828"
+    }
+  ],
+  "showTacticRowBackground": true,
+  "selectSubtechniquesWithParent": false,
+  "layout": {
+    "layout": "side",
+    "showID": true,
+    "showName": true
+  }
+}

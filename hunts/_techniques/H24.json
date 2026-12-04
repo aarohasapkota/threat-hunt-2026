@@ -1,0 +1,1 @@
+{"id":"H24","title":"On-prem Active Directory: Kerberos relay to AD CS, DC-facing CVEs, Kerberoasting, dMSA and DCSync","priority":"P1","techniques":["T1087.002","T1482","T1018","T1557","T1649","T1558.003","T1078.002","T1098","T1003.006","T1190","T1210","T1021.001","T1021.002","T1021.006","T1556"]}

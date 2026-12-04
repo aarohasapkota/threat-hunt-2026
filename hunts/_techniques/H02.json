@@ -1,0 +1,1 @@
+{"id":"H02","title":"Fortinet FortiCloud SSO bypass, EMS, and pre-exploited FortiGate / brute-forced VPN access","priority":"P1","techniques":["T1190","T1078","T1110.001","T1136.001","T1562.004","T1070","T1555","T1018","T1046","T1021.001","T1021.002","T1570","T1567.002","T1048","T1486","T1485"]}

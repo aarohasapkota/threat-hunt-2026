@@ -1,0 +1,1 @@
+{"id":"H26","title":"Third-party SaaS integration / OAuth token theft and SaaS data exfiltration","priority":"P1","techniques":["T1566.004","T1671","T1528","T1550.001","T1078.004","T1213.004","T1199","T1567"]}

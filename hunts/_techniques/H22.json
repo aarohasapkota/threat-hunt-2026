@@ -1,0 +1,1 @@
+{"id":"H22","title":"Device-code, OAuth-consent and app-password phishing against Entra ID","priority":"P1","techniques":["T1566.001","T1566.002","T1528","T1098.005","T1550.001","T1087.004","T1069.003","T1114.002","T1114.003","T1564.008","T1534","T1657"]}

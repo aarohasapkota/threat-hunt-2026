@@ -1,0 +1,1 @@
+{"id":"H04","title":"Cisco SD-WAN rogue peers, SD-WAN Manager/FMC webshells, Interlock via FMC, ISE and ASA/FTD","priority":"P1","techniques":["T1190","T1059.007","T1059.004","T1505.003","T1556","T1098","T1068","T1552.001","T1555","T1018","T1016","T1021.006","T1021.001","T1021.002","T1486","T1498"]}

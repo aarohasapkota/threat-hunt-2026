@@ -1,0 +1,1 @@
+{"id":"H16","title":"Windows local privilege-escalation zero-days used after initial access","priority":"P1","techniques":["T1059.001","T1068","T1134.001","T1136.001","T1098","T1562.001","T1014","T1003.001"]}

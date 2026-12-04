@@ -1,0 +1,1 @@
+{"id": "H36", "title": "BEC, M365 Direct Send spoofing and mailbox takeover", "priority": "P1", "techniques": ["T1672", "T1566.001", "T1566.002", "T1539", "T1550.004", "T1114.002", "T1564.008", "T1114.003", "T1534", "T1657"]}

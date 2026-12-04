@@ -1,0 +1,1 @@
+{"id": "H15", "title": "NTLM hash leakage and relay", "priority": "P2", "techniques": ["T1566.001", "T1566.002", "T1187", "T1557.001", "T1557", "T1110.002", "T1649", "T1078.002", "T1098", "T1556", "T1021.002"]}

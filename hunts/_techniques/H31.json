@@ -1,0 +1,1 @@
+{"id":"H31","title":"CI/CD and GitHub Actions compromise (tag hijack, Pwn Request, cache poisoning, OIDC theft)","priority":"P1","techniques":["T1195.002","T1078.004","T1059.004","T1059.006","T1554","T1098","T1552.001","T1552.004","T1528","T1567","T1041","T1199","T1195.001"]}

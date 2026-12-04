@@ -1,0 +1,1 @@
+{"id":"H34","title":"Exploitation of exposed self-hosted AI/ML infrastructure (Langflow, LiteLLM, n8n, Ray, Ollama, ComfyUI)","priority":"P1","techniques":["T1595.002","T1190","T1059.004","T1059.006","T1505","T1505.003","T1053.003","T1552.001","T1552.005","T1078.004","T1580","T1496","T1071.001","T1567"]}

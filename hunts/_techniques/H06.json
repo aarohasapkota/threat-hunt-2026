@@ -1,0 +1,1 @@
+{"id":"H06","title":"SonicWall SMA1000 / SonicOS SSL-VPN compromise (INC chain, custom malware, Akira entry, EnCase BYOVD)","priority":"P1","techniques":["T1190","T1078","T1133","T1505","T1555","T1003","T1046","T1018","T1136.002","T1098","T1219","T1562.001","T1068","T1021.001","T1021.002","T1567.002","T1041","T1486","T1490"]}

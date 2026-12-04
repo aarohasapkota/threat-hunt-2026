@@ -1,0 +1,1 @@
+{"id":"H21","title":"macOS intrusions: Sapphire Sleet fake-Zoom chain, Axios npm payload and ClickFix stealers","priority":"P2","techniques":["T1566.002","T1566.003","T1204.004","T1204.002","T1059.002","T1195.002","T1059.007","T1056.002","T1555.001","T1543.001","T1036.005","T1620","T1553.001","T1005","T1567.002","T1071.001"]}
