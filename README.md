@@ -14,6 +14,8 @@ Built 2026-12-04 from a sweep of the 2026 threat landscape:
 |---|---|
 | `00_THREAT_CATALOG_2026.md` | **The extensive list.** Every 2026 attack, exploited CVE, campaign and company disclosure we found, each mapped to a hunt ID |
 | `hunts/HNN_*.md` | **40 hunt hypotheses.** Each has 11 sections: hypothesis, intel, ATT&CK attack path for *our* environment, data sources, detailed look-fors, KQL/SPL queries, checklist, triage table, first response, detection follow-up, references |
+| `hunts/INDEX.md` | One line per hunt with its preconditions. Use it to pick hunts without opening all 40 |
+| `tools/hunt.py` | Prints just one section or one query of a hunt, and digests CSV exports. Saves AI tokens |
 | `hunts/_TEMPLATE.md` | Template for writing new hunts |
 | `navigator/threat_hunt_2026_layer.json` | ATT&CK Navigator layer with 181 techniques. The score is the number of hunts covering each technique. Load it at https://mitre-attack.github.io/attack-navigator/ via *Open Existing Layer → Upload from local* |
 | `navigator/technique_coverage.md` | The same coverage as a table |
@@ -21,7 +23,7 @@ Built 2026-12-04 from a sweep of the 2026 threat landscape:
 | `tools/build_navigator_layer.py` | Rebuilds the layer after you add or edit hunts (`hunts/_techniques/HNN.json`) |
 
 ## Using it with AI coding agents
-Any AI coding assistant (Cursor, Claude Code, Copilot, Codex, Gemini CLI, Windsurf, Cline, Aider and others) can plan, adapt, run, triage and write up these hunts. The rules live in [`AGENTS.md`](AGENTS.md), and the how-to and prompts are in [`docs/USING_WITH_AI_AGENTS.md`](docs/USING_WITH_AI_AGENTS.md). Describe your environment in `environment.local.md` (copy it from `environment.example.md`; it's gitignored).
+Any AI coding assistant (Cursor, Claude Code, Copilot, Codex, Gemini CLI, Windsurf, Cline, Aider and others) can plan, adapt, run, triage and write up these hunts. The rules live in [`AGENTS.md`](AGENTS.md), and the how-to and prompts are in [`docs/USING_WITH_AI_AGENTS.md`](docs/USING_WITH_AI_AGENTS.md). **On a small AI plan?** See [`docs/SAVING_TOKENS.md`](docs/SAVING_TOKENS.md). Describe your environment in `environment.local.md` (copy it from `environment.example.md`; it's gitignored).
 
 ## How to use it
 1. **Scope out what doesn't apply.** Every hunt has a *Preconditions* row; for example, H03 only matters if you run PAN-OS with Captive Portal exposed. Mark the hunts that don't apply as N/A, then work through the rest.

@@ -1,0 +1,6 @@
+# Don't auto-pull into context via codebase search. Still readable on request.
+research/
+navigator/
+00_THREAT_CATALOG_2026.md
+hunts/H*.md
+results/

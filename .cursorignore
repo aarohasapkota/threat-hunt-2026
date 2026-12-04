@@ -1,0 +1,4 @@
+# Agents never need these. Generated or huge.
+navigator/threat_hunt_2026_layer.json
+results/**/*.csv
+exports/
